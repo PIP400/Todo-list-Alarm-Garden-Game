@@ -1,0 +1,6 @@
+{
+  "name": "Pixel TSB: Skill Gacha & Battlegrounds",
+  "description": "Premium High-Fidelity Custom Alarm Clock utility developed by MINU_Doapps, supporting persistent alarm scheduling, immersive audio synthesis, and native APK export for standalone installation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
